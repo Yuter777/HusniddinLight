@@ -54,6 +54,10 @@ export default defineNuxtConfig({
   },
 
   image: {
+    // Aniq ko‘rsatilmasa, Vercel’da "vercel" provayderi avtomatik tanlanadi va
+    // /_vercel/image havolalari statik generatsiyada 404 beradi. ipxStatic —
+    // rasmlar build paytida tayyor fayl bo‘lib .output/public/_ipx ga yoziladi.
+    provider: 'ipxStatic',
     quality: 70,
     format: ['avif', 'webp'],
     screens: { xs: 360, sm: 640, md: 768, lg: 1024, xl: 1280 },
