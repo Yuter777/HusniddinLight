@@ -78,5 +78,12 @@ export default defineNuxtConfig({
       routes: prerenderRoutes,
       failOnError: true,
     },
+    hooks: {
+      // Hamma sahifa oldindan generatsiya qilingan, SPA fallback (200.html) kerak emas.
+      // U bo‘lsa, Vercel mavjud bo‘lmagan manzillarga 404 o‘rniga 200 qaytaradi (soft 404).
+      'prerender:generate'(route) {
+        if (route.route === '/200.html') route.skip = true
+      },
+    },
   },
 })
