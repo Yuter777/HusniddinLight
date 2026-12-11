@@ -1,18 +1,6 @@
 <template>
-  <!-- SVG (vaqtincha namuna) — oddiy img; rasm — AVIF/WebP, srcset bilan -->
-  <img
-    v-if="isSvg"
-    :src="image.src"
-    :width="image.width"
-    :height="image.height"
-    :alt="image.alt"
-    loading="lazy"
-    decoding="async"
-    draggable="false"
-    class="h-full w-full object-cover"
-  >
+  <!-- AVIF/WebP, srcset bilan -->
   <NuxtPicture
-    v-else
     :src="image.src"
     :width="image.width"
     :height="image.height"
@@ -30,6 +18,5 @@
 <script setup lang="ts">
 import type { ImageView } from '~/data/views'
 
-const props = defineProps<{ image: ImageView; sizes: string }>()
-const isSvg = computed(() => props.image.src.endsWith('.svg'))
+defineProps<{ image: ImageView; sizes: string }>()
 </script>

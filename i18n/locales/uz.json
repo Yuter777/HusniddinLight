@@ -40,7 +40,7 @@
     "servicesTitle": "Xizmatlar",
     "servicesLead": "Faraga oid hamma ish bir joyda. Kerakli xizmatni tanlang — har biri haqida batafsil yozilgan.",
     "resultsTitle": "Oldin va keyin",
-    "resultsLead": "Slayderni chapga va o‘ngga surib, farqni ko‘ring.",
+    "resultsLead": "Polirovka va LED linza qanday farq berishini rasmlarda ko‘ring.",
     "carsTitle": "Qaysi mashinalar faralarini ta’mirlaymiz",
     "carsLead": "Modelingizni tanlang — shu mashinaning faralari haqida batafsil.",
     "whyTitle": "Nega aynan biz",
@@ -64,7 +64,8 @@
     "slider": "Oldin va keyin rasmlarini solishtirish",
     "value": "{before} {left}%, {after} {right}%",
     "sample": "Namuna rasm. Haqiqiy ishlarimiz rasmlari tez orada qo‘shiladi.",
-    "hint": "Suring"
+    "hint": "Suring",
+    "photo": "Foto"
   },
   "service": {
     "problemsTitle": "Qachon kerak bo‘ladi",

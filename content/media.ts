@@ -7,6 +7,11 @@ export interface MediaImage {
   alt: L10n
 }
 
+export interface PhotoCredit {
+  name: string
+  url: string
+}
+
 export interface ComparePair {
   before: MediaImage
   after: MediaImage
@@ -19,6 +24,13 @@ export interface ComparePair {
    * Haqiqiy rasmlar qo‘yilgach, false qiling.
    */
   sample: boolean
+  /**
+   * 'slider' — bitta kadr (bir xil joy, bir xil burchak), slayder bilan solishtiriladi.
+   * 'side' — ikki xil kadr, yonma-yon ko‘rsatiladi (ustma-ust qo‘yib bo‘lmaydi).
+   */
+  layout: 'slider' | 'side'
+  /** Begona fotolar mualliflari (masalan, Unsplash). Saytda rasm ostida ko‘rsatiladi. */
+  credits?: PhotoCredit[]
 }
 
 // TODO: egasi tasdiqlasin — bu juftlik haqiqiy ish rasmi emas (AI bilan yaratilganga o‘xshaydi).
@@ -50,27 +62,30 @@ export const polishCompare: ComparePair = {
     ru: 'Пожелтевшая мутная фара и она же после полировки. Двигайте ползунок.',
   },
   sample: true,
+  layout: 'slider',
 }
 
-// TODO: haqiqiy rasmlar kerak (SEO_CHECKLIST.md → «Kerakli rasmlar»).
-// Bir xil joy, bir xil burchak, kechasi: chapda galogen, o‘ngda LED linza bilan. Gorizontal, kamida 1600px.
+// Hozircha Unsplash’dan namuna fotolar (Unsplash License — tijoriy saytda bepul ishlatish mumkin).
+// Ular ikki xil joyda olingani uchun yonma-yon ko‘rsatiladi.
+// TODO: ustaxonaning o‘z fotolari kelsa (SEO_CHECKLIST.md → «Kerakli rasmlar»: bir xil joy, bir xil burchak,
+// kechasi, avval galogen, keyin LED linza bilan) — almashtiring, layout: 'slider', sample: false, credits olib tashlansin.
 export const ledCompare: ComparePair = {
   before: {
-    src: '/images/placeholders/yol-galogen.svg',
+    src: '/images/led-taqqoslash/yol-galogen.jpg',
     width: 1600,
-    height: 900,
+    height: 934,
     alt: {
-      uz: 'Kechki yo‘l: galogen fara bilan (namuna rasm)',
-      ru: 'Ночная дорога с галогеновыми фарами (пример)',
+      uz: 'Kechasi yo‘l haydovchi ko‘zidan: sarg‘ish, xira fara nuri yo‘lning faqat yaqin qismini yoritadi',
+      ru: 'Ночная дорога глазами водителя: тусклый желтоватый свет фар освещает только ближний участок',
     },
   },
   after: {
-    src: '/images/placeholders/yol-led-linza.svg',
+    src: '/images/led-taqqoslash/yol-led-linza.jpg',
     width: 1600,
     height: 900,
     alt: {
-      uz: 'Kechki yo‘l: LED linza bilan (namuna rasm)',
-      ru: 'Ночная дорога с LED линзами (пример)',
+      uz: 'Kechasi qorong‘i yo‘l oq va yorqin fara nuri bilan uzoqqacha yoritilgan',
+      ru: 'Тёмная ночная дорога, ярко освещённая белым светом фар далеко вперёд',
     },
   },
   beforeLabel: { uz: 'Galogen', ru: 'Галоген' },
@@ -80,10 +95,15 @@ export const ledCompare: ComparePair = {
     ru: 'Как светит на дорогу после установки LED линз',
   },
   caption: {
-    uz: 'Chapda — oddiy galogen fara, o‘ngda — o‘sha mashina LED linza bilan. Haqiqiy rasmlar tez orada qo‘shiladi.',
-    ru: 'Слева — обычная галогеновая фара, справа — та же машина с LED линзами. Реальные фото скоро добавим.',
+    uz: 'Galogen faraning nuri sarg‘ish va xira — yo‘lning faqat yaqin qismi ko‘rinadi. LED linzaning nuri oq va yorqin — yo‘l uzoqqacha yoritiladi.',
+    ru: 'У галогеновой фары свет желтоватый и тусклый — видно только ближний участок дороги. У LED линзы свет белый и яркий — дорога освещена далеко вперёд.',
   },
   sample: true,
+  layout: 'side',
+  credits: [
+    { name: 'Kelly Sikkema', url: 'https://unsplash.com/photos/4KzwQGsDRvA' },
+    { name: 'Enq 1998', url: 'https://unsplash.com/photos/rk5tpUuVNt4' },
+  ],
 }
 
 /** Bosh sahifadagi asosiy rasm */
