@@ -1,0 +1,106 @@
+{
+  "a11y": {
+    "skip": "Asosiy matnga o‘tish"
+  },
+  "header": {
+    "home": "DALNIY.UZ — bosh sahifa",
+    "nav": "Asosiy menyu",
+    "menu": "Menyu"
+  },
+  "lang": {
+    "short": "RU",
+    "label": "Русская версия"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "services": "Xizmatlar",
+    "cars": "Mashinalar",
+    "results": "Oldin va keyin",
+    "location": "Manzil",
+    "faq": "Savollar",
+    "contact": "Aloqa"
+  },
+  "cta": {
+    "call": "Qo‘ng‘iroq qilish",
+    "callShort": "Qo‘ng‘iroq",
+    "telegram": "Telegram’da yozish",
+    "telegramShort": "Telegram",
+    "instagram": "Instagram",
+    "more": "Batafsil",
+    "allServices": "Barcha xizmatlar",
+    "allCars": "Barcha mashinalar",
+    "newTab": "yangi oynada ochiladi"
+  },
+  "home": {
+    "title": "Fara remonti va LED linza qo‘yish — Toshkent",
+    "description": "Fara remonti, LED va bi-LED linza qo‘yish, polirovka, steklo almashtirish va sozlash. Sergeli avtobozori, Toshkent. Sesh–Yak 09:00–18:00.",
+    "eyebrow": "Sergeli avtobozori · Toshkent",
+    "h1": "Fara remonti va LED linza qo‘yish — Toshkent, Sergeli avtobozori",
+    "lead": "Singan, xira yoki terlagan faralarni tiklaymiz, LED linza qo‘yamiz, steklosini almashtiramiz va nurini sozlaymiz.",
+    "servicesTitle": "Xizmatlar",
+    "servicesLead": "Faraga oid hamma ish bir joyda. Kerakli xizmatni tanlang — har biri haqida batafsil yozilgan.",
+    "resultsTitle": "Oldin va keyin",
+    "resultsLead": "Slayderni chapga va o‘ngga surib, farqni ko‘ring.",
+    "carsTitle": "Qaysi mashinalar faralarini ta’mirlaymiz",
+    "carsLead": "Modelingizni tanlang — shu mashinaning faralari haqida batafsil.",
+    "whyTitle": "Nega aynan biz",
+    "locationTitle": "Manzil va ish vaqti",
+    "faqTitle": "Ko‘p beriladigan savollar"
+  },
+  "contact": {
+    "title": "Bog‘lanish",
+    "lead": "Faraning rasmini Telegram’ga yuboring yoki qo‘ng‘iroq qiling — nima qilish kerakligini aytamiz.",
+    "phone": "Telefon",
+    "address": "Manzil",
+    "hours": "Ish vaqti"
+  },
+  "location": {
+    "openMap": "Yandex Xaritada ochish",
+    "showMap": "Xaritani ko‘rsatish",
+    "mapTitle": "DALNIY.UZ joylashuvi — Yandex Xarita",
+    "mapHint": "Internet trafigini tejash uchun xarita faqat tugmani bosganingizda yuklanadi."
+  },
+  "compare": {
+    "slider": "Oldin va keyin rasmlarini solishtirish",
+    "value": "{before} {left}%, {after} {right}%",
+    "sample": "Namuna rasm. Haqiqiy ishlarimiz rasmlari tez orada qo‘shiladi.",
+    "hint": "Suring"
+  },
+  "service": {
+    "problemsTitle": "Qachon kerak bo‘ladi",
+    "stepsTitle": "Ish qanday bajariladi",
+    "carsTitle": "Bu xizmat qaysi mashinalar uchun",
+    "faqTitle": "Savollar",
+    "relatedTitle": "Boshqa xizmatlar"
+  },
+  "servicesHub": {
+    "title": "Fara xizmatlari: remont, linza, polirovka",
+    "description": "Fara remonti, LED linza qo‘yish, polirovka, steklo almashtirish, sozlash, fara sotish va sotib olish — Toshkent, Sergeli avtobozori.",
+    "h1": "Fara xizmatlari",
+    "lead": "Quyida biz bajaradigan barcha ishlar. Qaysi biri kerakligini bilmasangiz — faraning rasmini yuboring, maslahat beramiz."
+  },
+  "car": {
+    "servicesTitle": "{model} uchun xizmatlar",
+    "otherTitle": "Boshqa mashinalar"
+  },
+  "carsHub": {
+    "title": "Mashina modeli bo‘yicha fara remonti — Toshkent",
+    "description": "Spark, Cobalt, Gentra, Malibu, BMW, Mercedes va boshqa mashinalar faralari remonti, polirovka va linza qo‘yish. Sergeli avtobozori, Toshkent.",
+    "h1": "Mashina modeli bo‘yicha fara remonti",
+    "lead": "Har bir mashinaning faralari o‘ziga xos: birida oyna tez sarg‘ayadi, boshqasida terlash ko‘p, uchinchisida yangi fara juda qimmat. Modelingizni tanlang."
+  },
+  "footer": {
+    "about": "Toshkentdagi fara ustaxonasi: fara remonti, LED linza qo‘yish, polirovka, steklo almashtirish va sozlash.",
+    "services": "Xizmatlar",
+    "cars": "Mashinalar",
+    "contacts": "Aloqa",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "error": {
+    "title404": "Sahifa topilmadi",
+    "text404": "Bu manzilda sahifa yo‘q. Bosh sahifaga qayting yoki bizga qo‘ng‘iroq qiling.",
+    "title": "Xatolik yuz berdi",
+    "text": "Sahifani ochib bo‘lmadi. Birozdan keyin qayta urinib ko‘ring yoki bizga qo‘ng‘iroq qiling.",
+    "back": "Bosh sahifaga qaytish"
+  }
+}

@@ -1,23 +1,27 @@
 {
-  "name": "husniddin-lights",
-  "version": "1.0.0",
+  "name": "dalniy-uz",
+  "version": "2.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "nuxi dev",
+    "build": "nuxi generate",
+    "generate": "nuxi generate",
+    "preview": "npx serve .output/public",
+    "check:seo": "node scripts/check-seo.mjs",
+    "postinstall": "nuxi prepare"
   },
   "dependencies": {
-    "vue": "^3.4.21",
-    "three": "^0.162.0",
-    "gsap": "^3.12.5",
-    "lenis": "^1.1.5"
+    "@nuxt/image": "^2.2.1",
+    "@nuxtjs/i18n": "^10.8.0",
+    "nuxt": "^3.21.11",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.0.4",
     "autoprefixer": "^10.4.19",
     "postcss": "^8.4.38",
-    "tailwindcss": "^3.4.3",
-    "vite": "^5.2.0"
+    "sharp": "^0.34.0",
+    "tailwindcss": "^3.4.3"
   }
 }
