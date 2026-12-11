@@ -7,11 +7,6 @@ export interface MediaImage {
   alt: L10n
 }
 
-export interface PhotoCredit {
-  name: string
-  url: string
-}
-
 export interface ComparePair {
   before: MediaImage
   after: MediaImage
@@ -24,13 +19,6 @@ export interface ComparePair {
    * Haqiqiy rasmlar qo‘yilgach, false qiling.
    */
   sample: boolean
-  /**
-   * 'slider' — bitta kadr (bir xil joy, bir xil burchak), slayder bilan solishtiriladi.
-   * 'side' — ikki xil kadr, yonma-yon ko‘rsatiladi (ustma-ust qo‘yib bo‘lmaydi).
-   */
-  layout: 'slider' | 'side'
-  /** Begona fotolar mualliflari (masalan, Unsplash). Saytda rasm ostida ko‘rsatiladi. */
-  credits?: PhotoCredit[]
 }
 
 // TODO: egasi tasdiqlasin — bu juftlik haqiqiy ish rasmi emas (AI bilan yaratilganga o‘xshaydi).
@@ -62,30 +50,27 @@ export const polishCompare: ComparePair = {
     ru: 'Пожелтевшая мутная фара и она же после полировки. Двигайте ползунок.',
   },
   sample: true,
-  layout: 'slider',
 }
 
-// Hozircha Unsplash’dan namuna fotolar (Unsplash License — tijoriy saytda bepul ishlatish mumkin).
-// Ular ikki xil joyda olingani uchun yonma-yon ko‘rsatiladi.
-// TODO: ustaxonaning o‘z fotolari kelsa (SEO_CHECKLIST.md → «Kerakli rasmlar»: bir xil joy, bir xil burchak,
-// kechasi, avval galogen, keyin LED linza bilan) — almashtiring, layout: 'slider', sample: false, credits olib tashlansin.
+// Egasi tayyorlagan rasmlar: bir xil kadr (salondan, tungi trassa), avval galogen, keyin LED linza bilan.
+// TODO: egasi tasdiqlasin — bu ustaxonaning haqiqiy ishi bo‘lsa, sample: false qiling («Namuna rasm» belgisi yo‘qoladi).
 export const ledCompare: ComparePair = {
   before: {
-    src: '/images/led-taqqoslash/yol-galogen.jpg',
-    width: 1600,
-    height: 934,
+    src: '/images/led-taqqoslash/yol-galogen.webp',
+    width: 1376,
+    height: 768,
     alt: {
-      uz: 'Kechasi yo‘l haydovchi ko‘zidan: sarg‘ish, xira fara nuri yo‘lning faqat yaqin qismini yoritadi',
-      ru: 'Ночная дорога глазами водителя: тусклый желтоватый свет фар освещает только ближний участок',
+      uz: 'Kechasi trassa salondan: galogen faraning sarg‘ish, xira nuri yo‘lni yaqingacha yoritadi',
+      ru: 'Ночная трасса из салона: желтоватый тусклый свет галогеновых фар освещает дорогу недалеко',
     },
   },
   after: {
-    src: '/images/led-taqqoslash/yol-led-linza.jpg',
-    width: 1600,
-    height: 900,
+    src: '/images/led-taqqoslash/yol-led-linza.webp',
+    width: 1376,
+    height: 768,
     alt: {
-      uz: 'Kechasi qorong‘i yo‘l oq va yorqin fara nuri bilan uzoqqacha yoritilgan',
-      ru: 'Тёмная ночная дорога, ярко освещённая белым светом фар далеко вперёд',
+      uz: 'O‘sha trassa LED linza bilan: oq va yorqin nur yo‘lni, chetlarini va belgilarni uzoqqacha yoritadi',
+      ru: 'Та же трасса с LED линзами: белый яркий свет освещает дорогу, обочины и знаки далеко вперёд',
     },
   },
   beforeLabel: { uz: 'Galogen', ru: 'Галоген' },
@@ -95,15 +80,10 @@ export const ledCompare: ComparePair = {
     ru: 'Как светит на дорогу после установки LED линз',
   },
   caption: {
-    uz: 'Galogen faraning nuri sarg‘ish va xira — yo‘lning faqat yaqin qismi ko‘rinadi. LED linzaning nuri oq va yorqin — yo‘l uzoqqacha yoritiladi.',
-    ru: 'У галогеновой фары свет желтоватый и тусклый — видно только ближний участок дороги. У LED линзы свет белый и яркий — дорога освещена далеко вперёд.',
+    uz: 'Chapda — galogen fara, o‘ngda — o‘sha yo‘l LED linza bilan. Slayderni suring.',
+    ru: 'Слева — галогеновые фары, справа — та же дорога с LED линзами. Двигайте ползунок.',
   },
   sample: true,
-  layout: 'side',
-  credits: [
-    { name: 'Kelly Sikkema', url: 'https://unsplash.com/photos/4KzwQGsDRvA' },
-    { name: 'Enq 1998', url: 'https://unsplash.com/photos/rk5tpUuVNt4' },
-  ],
 }
 
 /** Bosh sahifadagi asosiy rasm */

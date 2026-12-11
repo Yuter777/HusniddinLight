@@ -66,7 +66,7 @@ Rasm — eng katta zaif joy. Hozirgi rasmlar vaqtinchalik:
 
 | Joy | Hozir | Kerak |
 |---|---|---|
-| **LED yo‘l solishtirish** (bosh sahifa + LED sahifasi) | Unsplash’dan 2 ta namuna foto (har xil joy, shuning uchun yonma-yon; «Namuna rasm» belgisi va mualliflar ko‘rsatilgan) | 2 ta tungi foto: **bir xil joy, bir xil burchak**, kamera shtativda, mashina bir joyda turadi. 1) galogen chiroq bilan, 2) LED linza qo‘yilgandan keyin. Gorizontal, kamida **1600 px** kenglik, kamera sozlamalari (ISO, ekspozitsiya) ikkalasida bir xil. |
+| **LED yo‘l solishtirish** (bosh sahifa + LED sahifasi) | egasi tayyorlagan 2 ta rasm (bir xil kadr, slayder; hozircha «Namuna rasm» belgisi bilan — haqiqiy ish bo‘lsa, `content/media.ts`da `sample: false`) | 2 ta tungi foto: **bir xil joy, bir xil burchak**, kamera shtativda, mashina bir joyda turadi. 1) galogen chiroq bilan, 2) LED linza qo‘yilgandan keyin. Gorizontal, kamida **1600 px** kenglik, kamera sozlamalari (ISO, ekspozitsiya) ikkalasida bir xil. |
 | **Polirovka oldin/keyin** (bosh sahifa + polirovka sahifasi) | namuna rasm (sun’iy yaratilganga o‘xshaydi, saytda "Namuna rasm" deb belgilangan) | Haqiqiy ishdan 2 ta foto: bitta fara polirovkadan oldin va keyin, bir xil burchak va yorug‘likda. Gorizontal, ≥1600 px. |
 | **13 ta model sahifasi** | internet-do‘kon mahsulot rasmlari; BMW va Mercedes past sifatli (≈430 px), Damas rasmida yozuv bor | Har model uchun ustaxonada qilingan ishning 1–3 ta fotosi (fara mashinada yoki stolda), ≥1200 px. Fayl nomi: `chevrolet-spark-fara.jpg` kabi. |
 | Ustaxona | yo‘q | Tashqaridan (yo‘l ko‘rsatkichi sifatida) va ichkaridan 2–3 ta foto — Google/Yandex kartochkalari uchun ham kerak. |

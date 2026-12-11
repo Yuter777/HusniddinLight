@@ -35,20 +35,7 @@
       <div class="container-page max-w-4xl">
         <h2 id="compare-title" class="h2">{{ compare.title }}</h2>
         <div class="mt-6">
-          <LazyCompareSideBySide
-            v-if="compare.layout === 'side'"
-            hydrate-never
-            :before="compare.before"
-            :after="compare.after"
-            :before-label="compare.beforeLabel"
-            :after-label="compare.afterLabel"
-            :caption="compare.caption"
-            :sample="compare.sample"
-            :credits="compare.credits"
-            sizes="xs:100vw sm:50vw md:440px"
-          />
           <LazyCompareSlider
-            v-else
             hydrate-on-visible
             :before="compare.before"
             :after="compare.after"
@@ -133,8 +120,6 @@ const compare = computed(() => {
     title: pair.title[l],
     caption: pair.caption[l],
     sample: pair.sample,
-    layout: pair.layout,
-    credits: pair.credits ?? [],
     beforeLabel: pair.beforeLabel[l],
     afterLabel: pair.afterLabel[l],
     before: { ...pair.before, alt: pair.before.alt[l] },

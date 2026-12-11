@@ -66,19 +66,7 @@
         <div class="mt-8 grid gap-10 md:grid-cols-2 md:gap-8">
           <div v-for="c in compares" :key="c.title">
             <h3 class="mb-3 text-xl font-bold text-fg">{{ c.title }}</h3>
-            <LazyCompareSideBySide
-              v-if="c.layout === 'side'"
-              hydrate-never
-              :before="c.before"
-              :after="c.after"
-              :before-label="c.beforeLabel"
-              :after-label="c.afterLabel"
-              :caption="c.caption"
-              :sample="c.sample"
-              :credits="c.credits"
-            />
             <LazyCompareSlider
-              v-else
               hydrate-on-visible
               :before="c.before"
               :after="c.after"
@@ -195,8 +183,6 @@ const toView = (p: ComparePair, slug: keyof typeof SERVICE_SLUGS, linkName: stri
     title: p.title[l],
     caption: p.caption[l],
     sample: p.sample,
-    layout: p.layout,
-    credits: p.credits ?? [],
     beforeLabel: p.beforeLabel[l],
     afterLabel: p.afterLabel[l],
     before: { ...p.before, alt: p.before.alt[l] },
