@@ -42,7 +42,6 @@
             :before-label="compare.beforeLabel"
             :after-label="compare.afterLabel"
             :caption="compare.caption"
-            :sample="compare.sample"
             :label="compare.title"
             sizes="xs:100vw sm:100vw md:800px"
           />

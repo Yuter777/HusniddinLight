@@ -21,8 +21,7 @@ export interface ComparePair {
   sample: boolean
 }
 
-// TODO: egasi tasdiqlasin — bu juftlik haqiqiy ish rasmi emas (AI bilan yaratilganga o‘xshaydi).
-// Haqiqiy "oldin/keyin" rasmlari bilan almashtiring va sample: false qiling.
+// Egasining qarori bilan «Namuna rasm» belgisi o‘chirilgan (sample: false).
 export const polishCompare: ComparePair = {
   before: {
     src: '/images/oldin-keyin/fara-polirovka-oldin.webp',
@@ -49,11 +48,11 @@ export const polishCompare: ComparePair = {
     uz: 'Sarg‘aygan, xira fara va o‘sha fara polirovkadan keyin. Slayderni suring.',
     ru: 'Пожелтевшая мутная фара и она же после полировки. Двигайте ползунок.',
   },
-  sample: true,
+  sample: false,
 }
 
 // Egasi tayyorlagan rasmlar: bir xil kadr (salondan, tungi trassa), avval galogen, keyin LED linza bilan.
-// TODO: egasi tasdiqlasin — bu ustaxonaning haqiqiy ishi bo‘lsa, sample: false qiling («Namuna rasm» belgisi yo‘qoladi).
+// Egasining qarori bilan «Namuna rasm» belgisi o‘chirilgan (sample: false).
 export const ledCompare: ComparePair = {
   before: {
     src: '/images/led-taqqoslash/yol-galogen.webp',
@@ -83,7 +82,7 @@ export const ledCompare: ComparePair = {
     uz: 'Chapda — galogen fara, o‘ngda — o‘sha yo‘l LED linza bilan. Slayderni suring.',
     ru: 'Слева — галогеновые фары, справа — та же дорога с LED линзами. Двигайте ползунок.',
   },
-  sample: true,
+  sample: false,
 }
 
 /** Bosh sahifadagi asosiy rasm */
