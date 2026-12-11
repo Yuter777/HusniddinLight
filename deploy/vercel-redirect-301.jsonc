@@ -1,0 +1,26 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// ESKI MANZILDAN YANGI DOMENGA 301 REDIRECT — HOZIRCHA O‘CHIRILGAN
+//
+// Nega alohida faylda: vercel.json oddiy JSON, unda izoh yozib bo‘lmaydi, Vercel esa
+// noma’lum kalitlarni (masalan "//" yoki "_disabled") qabul qilmay, deploy’ni to‘xtatadi.
+// Shuning uchun tayyor qoida shu yerda turadi.
+//
+// QACHON YOQISH KERAK: dalniy.uz domeni Vercel’dagi shu loyihaga ulangan va
+// https://dalniy.uz ochilayotgan bo‘lsa. Undan oldin yoqilsa, eski manzil ishlamay qoladi.
+//
+// QANDAY YOQISH:
+//   1) Pastdagi obyektni vercel.json ichidagi "redirects": [] massiviga qo‘ying:
+//        "redirects": [ { ...shu obyekt... } ]
+//   2) Commit + push → Vercel qayta deploy qiladi.
+//   3) Tekshirish:  curl -I https://husniddin-light.vercel.app/ru
+//      Javob:       HTTP/2 301  va  location: https://dalniy.uz/ru
+//
+// MUQOBIL YO‘L (kodsiz): Vercel → Project → Settings → Domains → husniddin-light.vercel.app
+// yonidagi "Edit" → "Redirect to" = dalniy.uz, status 301. Ikkalasidan bittasi yetarli.
+// ─────────────────────────────────────────────────────────────────────────────
+{
+  "source": "/:path*",
+  "has": [{ "type": "host", "value": "husniddin-light.vercel.app" }],
+  "destination": "https://dalniy.uz/:path*",
+  "statusCode": 301
+}
