@@ -13,6 +13,10 @@ npm run preview      # generatsiya qilingan saytni lokal ko‘rish
 npm run check:seo    # generate’dan keyin SEO tekshiruvi
 ```
 
+**Hosting.** Vercel — `vercel.json`. Cloudflare Workers — `wrangler.jsonc`: `npx wrangler deploy` o‘zi
+`npm run generate` ni ishga tushirib, `.output/public` ni statik sayt sifatida yuklaydi (keshlash — `public/_headers`).
+`wrangler.jsonc` ni o‘chirmang: usiz wrangler loyihani "Nuxt server" deb o‘zi sozlaydi va build yiqiladi.
+
 ## Qayerda nima turadi
 
 | Nima | Fayl |

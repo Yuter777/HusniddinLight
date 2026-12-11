@@ -1,0 +1,18 @@
+// Cloudflare Workers sozlamasi. Sayt to‘liq statik (nuxi generate): server kodi yo‘q, faqat tayyor fayllar.
+// Bu fayl bo‘lmasa, `npx wrangler deploy` loyihani o‘zi "Nuxt server ilovasi" deb sozlaydi
+// (preset cloudflare-module, main .output/server/index.mjs) va build yiqiladi.
+{
+  "name": "husniddinlight",
+  "compatibility_date": "2026-12-08",
+  // `wrangler deploy` avval saytni yig‘adi, keyin .output/public ni yuklaydi.
+  "build": {
+    "command": "npm run generate"
+  },
+  "assets": {
+    "directory": "./.output/public",
+    // /xizmatlar/fara-remonti/index.html → /xizmatlar/fara-remonti (canonical havolalar shunday, oxirida "/" yo‘q).
+    "html_handling": "drop-trailing-slash",
+    // Mavjud bo‘lmagan manzil — 404.html, status 404 (soft 404 bo‘lmasin).
+    "not_found_handling": "404-page"
+  }
+}

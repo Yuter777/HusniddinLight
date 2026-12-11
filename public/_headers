@@ -1,0 +1,17 @@
+/_nuxt/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_ipx/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/_ipx/f_avif*
+  Content-Type: image/avif
+
+/images/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/og/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400

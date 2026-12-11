@@ -1,6 +1,7 @@
 import { SITE_URL } from './content/site'
 import { allPages } from './data/pages'
 import { SECTION_PATHS } from './data/routes'
+import { encodeIpxUrlsInHtml } from './utils/ipx-url'
 
 // Barcha sahifalar (uz + ru) + sitemap va robots — hammasi tayyor HTML/fayl bo‘lib chiqadi.
 const prerenderRoutes = [...allPages().flatMap((p) => [p.uz, p.ru]), '/sitemap.xml', '/robots.txt']
@@ -62,6 +63,11 @@ export default defineNuxtConfig({
     format: ['avif', 'webp'],
     screens: { xs: 360, sm: 640, md: 768, lg: 1024, xl: 1280 },
     densities: [1, 2],
+    // Build’da ishlatiladigan ipxStatic: brauzerga rasm manzili `&` o‘rniga `%26` bilan beriladi
+    // (Cloudflare `&` li yo‘lni redirect qiladi). Dev’ga ta’sir qilmaydi — u yerda oddiy ipx.
+    providers: {
+      ipxStatic: { provider: '~/providers/ipx-static.ts' },
+    },
   },
 
   experimental: {
@@ -83,6 +89,10 @@ export default defineNuxtConfig({
       // U bo‘lsa, Vercel mavjud bo‘lmagan manzillarga 404 o‘rniga 200 qaytaradi (soft 404).
       'prerender:generate'(route) {
         if (route.route === '/200.html') route.skip = true
+        // Rasm manzillari: `&` → `%26` (sababi: utils/ipx-url.ts). Fayllar diskda `&` bilan qoladi.
+        if (route.fileName?.endsWith('.html') && route.contents?.includes('/_ipx/')) {
+          route.contents = encodeIpxUrlsInHtml(route.contents)
+        }
       },
     },
   },
